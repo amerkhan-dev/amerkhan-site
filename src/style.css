@@ -9,7 +9,6 @@ a:focus-visible{outline:2px solid #111;outline-offset:3px}
 header{display:flex;align-items:center;gap:32px}
 .photo{display:block;flex:none}
 .photo img{display:block;width:152px;height:152px;object-fit:cover;border-radius:50%}
-.status{margin:0;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
 h1{font-size:clamp(44px,9vw,68px);line-height:1.05;letter-spacing:-.02em;margin:6px 0}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
 .links a{display:inline-flex;align-items:center;gap:8px;border:1px solid #111;border-radius:999px;padding:4px 15px;font-size:15px;text-decoration:none;transition:background .15s,color .15s}
