@@ -3,5 +3,5 @@
 <text x="100" y="300" font-size="112" font-weight="700" fill="#111">Amer Khan</text>
 <text x="100" y="380" font-size="36" fill="#666">Computer Science &amp; Engineering, UConn ’28</text>
 <path d="M100 450h1000" stroke="#111" stroke-width="2"/>
-<text x="100" y="530" font-size="28" fill="#111">amerkhan.vercel.app</text>
+<text x="100" y="530" font-size="28" fill="#111">amerkhan.dev</text>
 </svg>

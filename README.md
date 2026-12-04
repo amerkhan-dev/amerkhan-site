@@ -1,4 +1,4 @@
-# amerkhan.vercel.app
+# amerkhan.dev
 
 A single static page built with Vite. Content is in `index.html`, styles in `src/style.css`.
 
